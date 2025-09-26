@@ -1,2 +1,6 @@
 Hello from main
+<<<<<<< HEAD
 footer section
+=======
+header section
+>>>>>>> feat/header
